@@ -12,7 +12,7 @@ One action, **137 linters**. Each one checks a specific regulation, deadline or 
     path: .
     # ext: .py
     # report: json
-    # license: ${{ secrets.READYSTACK_LICENSE }}
+    # license: ${{ secrets.RULESTAMP_LICENSE }}
     # summary: true     # findings table on the run page (default)
     # comment: true     # one PR comment, updated on every push - add the permissions below
 ```
@@ -27,7 +27,7 @@ permissions:
 
 Single-file checks are free. Folder sweeps (`--dir`, what this action runs) need a licence key: $29 once per tool, or one team key ($149 once, 5 seats) for every tool — https://getreadystack.com/pricing?ref=gh-action
 
-Every tool also runs locally (`npx @readystack/<tool> <file>`) and as an MCP server (`--mcp`) for Claude Code, Cursor and Windsurf.
+Every tool also has a free web version: https://getreadystack.com/?ref=gh-action
 
 ## Tools
 
